@@ -169,12 +169,10 @@ Hasil akhir analisis mengacu pada pengujian yang dilakukan melalui aplikasi.
 
 ## 👥 Anggota Kelompok
 
-1. Keiza Milanetto
-2. Ajwa Zein
-3. Hugo Mahadana
-4. Muhammad Rizky Sudiana
-5. Abdul Qodir Aljailani
-6. Febrian Hadi Wibowo
+1. Keiza Milanetto Ajwa Zein
+2. Hugo Mahadana
+3. Muhammad Rizky Sudiana
+4. Abdul Qodir Aljailani
 
 ---
 
